@@ -55,6 +55,7 @@ class TestCRUDMixin:
         user = ExampleUserModel(username="foo", email="foo@bar.com")
         user.save()
         user.update(commit=commit, username="bar")
+        db.session.rollback()
         from sqlalchemy import text
 
         retrieved = db.session.execute(text("select * from testusers")).fetchone()
