@@ -1,6 +1,6 @@
 # ================================== BUILDER ===================================
 ARG INSTALL_PYTHON_VERSION=${INSTALL_PYTHON_VERSION:-"3.11.0"}
-ARG INSTALL_NODE_VERSION=${INSTALL_NODE_VERSION:-"22.0.0"}
+ARG INSTALL_NODE_VERSION=${INSTALL_NODE_VERSION:-"22.18.0"}
 
 FROM node:${INSTALL_NODE_VERSION}-bullseye-slim AS node
 FROM python:${INSTALL_PYTHON_VERSION}-slim-buster AS builder

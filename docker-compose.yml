@@ -6,7 +6,7 @@ services:
       target: development
       args:
         INSTALL_PYTHON_VERSION: 3.11.0
-        INSTALL_NODE_VERSION: 22.0.0
+        INSTALL_NODE_VERSION: 22.18.0
     image: "anime-development"
     ports:
       - "5001:5000"
@@ -21,7 +21,7 @@ services:
       target: production
       args:
         INSTALL_PYTHON_VERSION: 3.11.0
-        INSTALL_NODE_VERSION: 22.0.0
+        INSTALL_NODE_VERSION: 22.18.0
     image: "anime-production"
     ports:
       - "5000:5000"
@@ -40,7 +40,7 @@ services:
       target: development
       args:
         INSTALL_PYTHON_VERSION: 3.11.0
-        INSTALL_NODE_VERSION: 22.0.0
+        INSTALL_NODE_VERSION: 22.18.0
     entrypoint: flask
     environment:
       FLASK_ENV: production
